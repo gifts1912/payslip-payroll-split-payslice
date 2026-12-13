@@ -1,0 +1,44 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "payslice",
+  "displayName": "Payslip Generator & Payroll Split · PaySlice",
+  "version": "0.1.0",
+  "description": "Payslip generator and payroll split: split a payroll sheet into one payslip per employee, protect each with its own password, draft one email per person, and check headcount and totals. Salary data stays local, never sent to the AI.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Use PaySlice in the current workspace",
+    "Run PaySlice on this project and open the interactive view"
+  ],
+  "author": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com",
+    "url": "https://zhiyuanv.com"
+  },
+  "homepage": "https://zhiyuanv.com/payslice.html",
+  "repository": "https://github.com/zhiyuanvision-lang/payslip-payroll-split-payslice",
+  "license": "MIT",
+  "keywords": [
+    "工资条拆分",
+    "工资条",
+    "工资表",
+    "工资表加密",
+    "一人一表",
+    "拆分excel",
+    "工资单",
+    "payslip generator",
+    "payroll split",
+    "payslip",
+    "payroll",
+    "salary slip",
+    "excel",
+    "split excel",
+    "hr",
+    "password protect",
+    "email draft",
+    "deepseek",
+    "mcp",
+    "payslice",
+    "工资条群发",
+    "工资条加密"
+  ]
+}

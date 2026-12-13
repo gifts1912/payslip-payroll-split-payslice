@@ -1,0 +1,84 @@
+{
+  "name": "payslice",
+  "displayName": "Payslip Generator & Payroll Split · PaySlice",
+  "displayNameShort": "Payslip Generator · PaySlice",
+  "displayNameZh": "工资条拆分与工资表加密 · PaySlice",
+  "displayNameMiniZh": "工资条拆分·PaySlice",
+  "description": "Payslip generator and payroll split: split a payroll sheet into one payslip per employee, protect each with its own password, draft one email per person, and check headcount and totals. Salary data stays local, never sent to the AI.",
+  "descriptionZh": "工资条拆分与工资表加密：把一张工资表按人拆成工资条，保留表头格式，一人一表、每份单独加密码，生成逐人邮件草稿，并核对人数和合计金额；Excel、WPS 保存的 .xlsx 都能拆，只在本机处理，工资数据不经过 AI 模型。",
+  "capabilities": [
+    "Split one payroll sheet into a payslip per employee, keeping headers and merged cells",
+    "Protect each payslip with its own password: random per person, or from the ID number",
+    "Draft one email per employee for you to review and send",
+    "Check that headcount and every amount column's total match the original sheet",
+    "Salary data stays on your computer and never goes to the AI model"
+  ],
+  "capabilitiesZh": [
+    "一张工资总表拆成每人一份工资条，保留表头和合并单元格",
+    "每份工资条单独加密码：每人随机密码，或取身份证号后 6 位",
+    "逐人生成邮件草稿，由你检查后再发",
+    "核对拆分后的人数和每个金额列的合计与总表一致",
+    "工资数据只在本机处理，不上传、不经过 AI 模型"
+  ],
+  "keywords": [
+    "工资条拆分",
+    "工资条",
+    "工资表",
+    "工资表加密",
+    "一人一表",
+    "拆分excel",
+    "工资单",
+    "payslip generator",
+    "payroll split",
+    "payslip",
+    "payroll",
+    "salary slip",
+    "excel",
+    "split excel",
+    "hr",
+    "password protect",
+    "email draft",
+    "deepseek",
+    "mcp",
+    "payslice",
+    "工资条群发",
+    "工资条加密"
+  ],
+  "coreTerms": [
+    "payslip"
+  ],
+  "githubTopics": [
+    "payslip",
+    "payroll",
+    "salary",
+    "hr",
+    "excel",
+    "xlsx",
+    "split-excel",
+    "email",
+    "encryption",
+    "human-resources",
+    "small-business",
+    "payslip-generator",
+    "productivity",
+    "dsh-plugin",
+    "deepseek",
+    "mcp",
+    "mcp-server",
+    "ai-agent",
+    "claude-code",
+    "cursor"
+  ],
+  "author": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com",
+    "url": "https://zhiyuanv.com"
+  },
+  "homepage": "https://zhiyuanv.com/payslice.html",
+  "repository": "https://github.com/zhiyuanvision-lang/payslip-payroll-split-payslice",
+  "packageNames": {
+    "harness": "dsh-payslip-payroll-split-payslice",
+    "mcp": "payslip-payroll-split-payslice-mcp"
+  },
+  "category": "productivity"
+}
