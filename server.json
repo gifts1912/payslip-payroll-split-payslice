@@ -1,28 +1,25 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.zhiyuanvision-lang/payslice-payslip",
+  "name": "com.zhiyuanv/payslice",
   "title": "Payslip Generator & Payroll Split · PaySlice",
   "description": "Payslip generator and payroll split: split a payroll sheet into one payslip per employee,.",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "websiteUrl": "https://zhiyuanv.com/payslice.html",
   "icons": [
     {
-      "src": "https://raw.githubusercontent.com/zhiyuanvision-lang/payslip-payroll-split-payslice/main/assets/icon.png",
-      "mimeType": "image/png",
-      "sizes": [
-        "512x512"
-      ]
+      "src": "https://www.zhiyuanv.com/assets/icons/payslice.svg",
+      "mimeType": "image/svg+xml"
     }
   ],
   "repository": {
-    "url": "https://github.com/zhiyuanvision-lang/payslip-payroll-split-payslice",
-    "source": "github"
+    "url": "https://gitlab.com/zhiyuanv/PaySlice",
+    "source": "gitlab"
   },
   "packages": [
     {
       "registryType": "npm",
       "identifier": "payslip-payroll-split-payslice-mcp",
-      "version": "0.1.0",
+      "version": "0.1.2",
       "transport": {
         "type": "stdio"
       },
