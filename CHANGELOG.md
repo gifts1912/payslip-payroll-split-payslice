@@ -1,5 +1,17 @@
 # Changelog
 
+## Unreleased
+
+## 0.1.3 (2026-12-17)
+
+- Update public repository and issue tracker links to `https://github.com/gifts1912`.
+
+- Free for your first 5 payroll sheets, without sign-in. Everything done on the same sheet within two hours is one use; the built-in example never counts.
+- Buying shows the WeChat Pay code at once, also inside Claude and Antigravity. Pro unlocks on payment; linking an email comes afterwards.
+- Fixed: `payslice install cursor` installs into Cursor only, the same as `--hosts cursor`; an unknown host name is an error (exit code 2) instead of installing everywhere. The same goes for `uninstall`.
+- Fixed: `payslice serve <folder>` uses that folder, and a missing folder is reported instead of ignored.
+- Fixed: `preview` and `split` report extra files instead of ignoring them.
+
 ## 0.1.1 (2026-12-14)
 
 - Pricing: PaySlice Pro is now a subscription — ¥3.9 / month in mainland China (WeChat Pay) or $19.9 / year elsewhere (card), renewed automatically, cancel any time. First-time subscribers get a 7-day free trial after signing up and are not charged before it ends. The trial without an account and the one-time purchase are gone; earlier one-time purchases remain valid forever.
