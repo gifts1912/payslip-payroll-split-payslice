@@ -5,8 +5,8 @@
   "displayNameZh": "工资条拆分与工资表加密 · PaySlice",
   "displayNameMiniZh": "工资条拆分·PaySlice",
   "description": "Payslip generator and payroll split: split a payroll sheet into one payslip per employee, protect each with its own password, draft one email per person, and check headcount and totals. Salary data stays local, never sent to the AI.",
-  "descriptionZh": "工资条拆分与工资表加密：把一张工资表按人拆成工资条，保留表头格式，一人一表、每份单独加密码，生成逐人邮件草稿，并核对人数和合计金额；Excel、WPS 保存的 .xlsx 都能拆，只在本机处理，工资数据不经过 AI 模型。",
-  "githubDescription": "Payslip generator & payroll split plugin for DeepSeek Harness, VS Code, Cursor & Claude Code. DeepSeek Harness 工资条拆分与工资表加密插件：split an Excel payroll sheet into one password-protected payslip per employee and check totals. Salary data is never sent to the AI.",
+  "descriptionZh": "工资条拆分与工资表加密：把一张工资表按人拆成工资条，保留表头格式，一人一表、每份单独加密码，生成逐人邮件草稿，并核对人数和合计金额；隐藏列、批注和别人的数据不会带进单人文件。只在本机处理，工资数据不经过 AI 模型。",
+  "githubDescription": "Payslip generator & payroll split plugin for DeepSeek Harness, VS Code, Cursor & Claude Code: split an Excel payroll sheet into one password-protected payslip per employee, with email drafts and total checks. 工资条拆分、工资表加密、一人一表。Salary data is never sent to the AI.",
   "capabilities": [
     "Split one payroll sheet into a payslip per employee, keeping headers and merged cells",
     "Protect each payslip with its own password: random per person, or from the ID number",

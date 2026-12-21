@@ -2,24 +2,37 @@
 
 ## Unreleased
 
+## 0.1.9 (2026-12-21)
+
+- On a slow or dead network the page no longer waits for the account answer: its buttons work at once, instead of after up to 8 seconds.
+- Payslips are now written from scratch with only the header and the employee's own cells, instead of copying the sheet and removing what should not be there. Left out, with a note in the preview: hidden columns, a table beside the payroll table, totals of all employees next to the title or in the footer, and hidden header rows. Every file is reopened and refused if it holds anything else.
+- More sheets are read correctly: "Total" after each department, department headings inside the table, several rows per person (merged name cell), bilingual and English headers, first and last name in two columns, blank or repeated header rows, amounts stored as text, Strict Open XML files, and sheets starting further down or to the right.
+- A payroll sheet that is itself password-protected can be opened: type its password in the page. It is used on this computer only.
+- Choose which worksheet to split in the page, use only the last characters of a column as the password, and leave the total row out of the comparison when it is not a plain sum.
+- Fixed: short employee numbers such as 01 made the check fail for no reason; a date column used as the password gave a day count instead of the date; a payslip with frozen panes could open scrolled away from the employee's row; line breaks and `$&` in a cell could be altered.
+- Sheets exported by a payroll system often hold formulas without results, which left net pay blank in the payslips. Common formulas (arithmetic, SUM, ROUND, IF, MAX and others) are now calculated on this computer, with a note to spot-check. If a formula cannot be calculated, the preview stops, names the columns and says how to fix the sheet.
+- A page header or footer that names an employee or states an amount no longer stops the whole split: that section is left out, with a note, and page numbers and the company name stay.
+- Every failed check now says which row, which part of the file, what kind of content and how to fix it.
+- When the totals do not match, the message names rows whose amounts are stored as text or merged across people.
+- The English page, file names, email drafts and check results are now fully in English, with an English sample (`--lang en` on the command line).
+- Nothing the AI model sees contains names, phone numbers, ID, bank or email values, even when the header rows are set wrongly.
+- Easier to read: buttons and gray text have more contrast, keyboard focus is visible, and the totals table fits a narrow panel.
+
 ## 0.1.8 (2026-12-21)
 
 - Recommendations: the panel offers other Yunfan tools at the same three moments as every Yunfan plugin: right after a task finishes, after a result has been on screen for a few seconds, and in the account panel's "More tools" list. One card at a time, dismissable with one click, never while you are typing or while a problem needs your attention.
 - The card's slot now docks to the bottom of the window so a counted recommendation was really on screen.
-
 
 ## 0.1.7 (2026-12-21)
 
 - VS Code: the card payment page opens beside the panel instead of over it, so paying no longer hides the panel (with two or more editor groups open it takes a tab as before).
 - Narrow panels: the refund confirmation and error messages are no longer cut off.
 
-
 ## 0.1.6 (2026-12-20)
 
 - Buying by card (outside mainland China): the card form starts loading as soon as the Pro window or the account panel appears, comes back into the panel by itself when it was slow to load, and is drawn dark in a dark panel.
 - VS Code: the card payment page opens in the editor's own browser tab (VS Code 1.109 or later) instead of sending you to the system browser.
 - An account that already has Pro is no longer handed an unpaid order.
-
 
 ## 0.1.5 (2026-12-17)
 
