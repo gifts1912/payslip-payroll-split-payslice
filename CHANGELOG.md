@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## 0.1.10 (2026-12-22)
+
+- Free without counting uses: reading, preview and the check of the whole sheet are unlimited, and payslips are free for the first 3 employees of every sheet (small sheets entirely). Pro makes them for everyone. A larger sheet is checked first and nothing is written until you choose; `--first-three` (CLI) or the second button on the page makes the free part.
+- The upgrade window says what is free and what the step needs.
+- The payment window can switch between WeChat Pay and a bank card.
+
 ## 0.1.9 (2026-12-21)
 
 - On a slow or dead network the page no longer waits for the account answer: its buttons work at once, instead of after up to 8 seconds.
