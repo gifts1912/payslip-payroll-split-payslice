@@ -3,7 +3,7 @@
   "name": "com.zhiyuanv/payslice",
   "title": "Payslip Generator & Payroll Split · PaySlice",
   "description": "Payslip generator and payroll split: split a payroll sheet into one payslip per employee.",
-  "version": "0.1.11",
+  "version": "0.1.12",
   "websiteUrl": "https://zhiyuanv.com/payslice.html",
   "icons": [
     {
@@ -19,7 +19,7 @@
     {
       "registryType": "npm",
       "identifier": "payslip-payroll-split-payslice-mcp",
-      "version": "0.1.11",
+      "version": "0.1.12",
       "transport": {
         "type": "stdio"
       },
