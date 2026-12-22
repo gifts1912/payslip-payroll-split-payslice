@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "payslip-payroll-split-payslice-mcp@0.1.12",
+        "payslip-payroll-split-payslice-mcp@0.1.13",
         "mcp"
       ]
     }
