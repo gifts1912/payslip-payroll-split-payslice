@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+## 0.1.11 (2026-12-22)
+
+- Fixed: the link that switches the payment window between WeChat Pay and a bank card did nothing.
+- Easier to read: stronger contrast for the example strip and the payment status, and the price note always matches the amount charged.
+
 ## 0.1.10 (2026-12-22)
 
 - Free without counting uses: reading, preview and the check of the whole sheet are unlimited, and payslips are free for the first 3 employees of every sheet (small sheets entirely). Pro makes them for everyone. A larger sheet is checked first and nothing is written until you choose; `--first-three` (CLI) or the second button on the page makes the free part.
