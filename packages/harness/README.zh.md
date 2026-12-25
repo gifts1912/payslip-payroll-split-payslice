@@ -11,3 +11,5 @@
 - 右侧栏打开本机页面，有虚构数据的一键示例
 
 官网：https://zhiyuanv.com/payslice.html
+
+点右侧栏的“+”，再点 **PaySlice** 卡片，不用先打开文件就能进来。

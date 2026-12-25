@@ -12,3 +12,5 @@ amount column's total are checked against the sheet.
 - Opens a local page in the right sidebar, with a one-click sample of fictional data
 
 Website: https://zhiyuanv.com/payslice.html
+
+To open it without a file, click “+” in the right sidebar and pick the **PaySlice** card.
