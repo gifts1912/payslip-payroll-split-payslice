@@ -2,6 +2,8 @@
 
 Payslip generator and Excel payroll split: split a payroll Excel sheet into one password-protected payslip per employee, draft individual emails, and verify headcount and totals locally without sending salary data to AI.
 
+![PaySlice Live UI Demo](https://www.zhiyuanv.com/gifs/demo-payslice-en.gif)
+
 ## Features
 
 - Split one payroll sheet into a payslip per employee, keeping headers and merged cells
@@ -21,6 +23,8 @@ Payslip generator and Excel payroll split: split a payroll Excel sheet into one 
 - **核对不过就不输出**：人数、每份工资条重新打开后的逐格内容、每个金额列的合计（与总表员工行之和、总表合计行）任何一项对不上，
   一个文件都不写，并说明哪里对不上。
 - 结果供参考，发出前请抽查几份（需人工复核）。
+
+![工资条拆分·PaySlice 真实界面演示](https://www.zhiyuanv.com/gifs/demo-payslice-zh.gif)
 
 ## 能做什么
 
