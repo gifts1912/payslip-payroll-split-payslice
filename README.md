@@ -1,6 +1,6 @@
 # Payslip Generator & Payroll Split · PaySlice
 
-Payslip generator and payroll split: split a payroll sheet into one payslip per employee, protect each with its own password, draft one email per person, and check headcount and totals. Salary data stays local, never sent to the AI.
+Payslip generator and Excel payroll split: split a payroll Excel sheet into one password-protected payslip per employee, draft individual emails, and verify headcount and totals locally without sending salary data to AI.
 
 ## Features
 
