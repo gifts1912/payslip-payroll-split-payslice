@@ -1,6 +1,6 @@
 {
   "name": "dsh-payslip-payroll-split-payslice",
-  "version": "0.1.20",
+  "version": "0.1.21",
   "description": "Payslip generator and Excel payroll split: split a payroll Excel sheet into one password-protected payslip per employee, draft individual emails, and verify headcount and totals locally without sending salary data to AI.",
   "homepage": "https://zhiyuanv.com/payslice.html",
   "repository": {
