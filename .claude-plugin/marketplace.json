@@ -9,7 +9,7 @@
       "name": "payslice",
       "source": "./packages/claude-plugin",
       "description": "Payslip generator and payroll split: split a payroll sheet into one payslip per employee, protect each with its own password, draft one email per person, and check headcount and totals. Salary data stays local, never sent to the AI.",
-      "version": "0.1.0",
+      "version": "0.1.24",
       "author": {
         "name": "Zhiyuan Vision",
         "email": "contact@zhiyuanv.com",
@@ -43,5 +43,5 @@
       ]
     }
   ],
-  "version": "0.1.23"
+  "version": "0.1.24"
 }
